@@ -19,6 +19,10 @@ module.exports = {
     {
       method: "shell.run",
       params: {
+        conda: {
+          path: "conda_env",
+          python: "python=3.11"
+        },
         venv: "env",
         path: "app",
         message: [
